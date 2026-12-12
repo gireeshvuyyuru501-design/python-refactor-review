@@ -1,0 +1,3 @@
+{
+  "source": "def label(value):\n    if value == None:\n        return \"missing\"\n    return str(value)\n"
+}
